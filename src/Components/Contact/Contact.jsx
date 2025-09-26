@@ -39,7 +39,7 @@ const Contact = () => {
       <div className="contact section_container">
         <div className="contact_heading">
           <h1>Contact</h1>
-          <p>Let's start right now!</p>
+          <p>Let's start right now1!</p>
         </div>
         <div className="contact_data">
           <div className="max_container contact_container">
